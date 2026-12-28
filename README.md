@@ -130,7 +130,7 @@ The website consists of six interconnected sections that visitors can explore th
 ## 📂 Project Structure
 
 ```text
-Fly-to-Space/
+Explore-Space/
 │
 ├── index.html             # Main interactive website
 ├── style.css              # Global styling and responsive design
@@ -151,13 +151,13 @@ Fly-to-Space/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Fly-to-Space.git
+git clone https://github.com/your-username/Explore-Space.git
 ```
 
 ### 2. Open the Project Directory
 
 ```bash
-cd Fly-to-Space
+cd Explore-Space
 ```
 
 ### 3. Launch the Website
