@@ -1,10 +1,10 @@
-# 🚀 Fly to Space
+#  Fly to Space
 
 **Six chapters. One continuous scroll from Earth to deep space and back.**
 
 Watch the Moon slip behind Earth, follow the spiral arms of a galaxy, then catch a tethered astronaut at work. Fly to Space pairs short astronomy lessons with animated scenes you can pause and study.
 
-![Fly to Space homepage with the Moon orbiting a sunlit Earth against a field of stars](preview.jpg)
+[Fly to Space homepage with the Moon orbiting a sunlit Earth against a field of stars](preview.jpg)
 
 [Quick start](#quick-start) · [Tour](#tour) · [Customize](#customize) · [Publish](#publish)
 
